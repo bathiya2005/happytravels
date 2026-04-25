@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact Us – Happy Tours Sri Lanka</title>
+  <meta name="description" content="Get in touch with Happy Tours Sri Lanka. We're here to help plan your perfect island adventure."/>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✈️</text></svg>"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Montserrat:wght@400;700;900&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+    :root {
+      --primary: #0ea5e9;
+      --secondary: #22c55e;
+      --dark: #0f172a;
+      --darker: #060d1a;
+      --glass: rgba(255,255,255,0.07);
+      --glass-border: rgba(255,255,255,0.12);
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: var(--dark);
+      color: var(--text);
+      overflow-x: hidden;
+    }
+
+  
+    .hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; }
+    .hamburger span { width: 24px; height: 2px; background: var(--text); transition: all .3s; border-radius: 2px; }
+
+    /* ─── PAGE HERO ─── */
+    .page-hero {
+      height: 45vh; min-height: 300px;
+      background: linear-gradient(135deg, var(--darker) 0%, #0c1f3f 50%, #041022 100%);
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      position: relative; overflow: hidden; margin-top: 70px;
+    }
+    .page-hero::before {
+      content: ''; position: absolute; inset: 0;
+      background: radial-gradient(ellipse 80% 60% at 50% 0%, rgba(14,165,233,.25) 0%, transparent 70%);
+    }
+    .page-hero-grid {
+      position: absolute; inset: 0; opacity: .08;
+      background-image: linear-gradient(rgba(14,165,233,.5) 1px, transparent 1px),
+                        linear-gradient(90deg, rgba(14,165,233,.5) 1px, transparent 1px);
+      background-size: 60px 60px;
+    }
+    .page-hero h1 {
+      font-family: 'Montserrat', sans-serif; font-weight: 900;
+      font-size: clamp(2rem, 5vw, 3.5rem);
+      background: linear-gradient(135deg, #fff 40%, var(--primary));
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+      position: relative; z-index: 1; text-align: center;
+    }
+    .breadcrumb {
+      position: relative; z-index: 1; margin-top: .8rem;
+      display: flex; align-items: center; gap: .5rem;
+      font-size: .85rem; color: var(--muted);
+    }
+    .breadcrumb a { color: var(--primary); text-decoration: none; }
+    .breadcrumb span { color: var(--muted); }
+
+    /* ─── CONTACT SECTION ─── */
+    .contact-section {
+      padding: 6rem 5%; max-width: 1280px; margin: 0 auto;
+    }
+
+    .contact-grid {
+      display: grid; grid-template-columns: 1fr 1.6fr; gap: 3rem;
+      align-items: start;
+    }
+
+    /* Info Cards */
+    .contact-info { display: flex; flex-direction: column; gap: 1.5rem; }
+
+    .info-header h2 {
+      font-family: 'Montserrat', sans-serif; font-weight: 800;
+      font-size: 1.8rem; line-height: 1.2;
+      background: linear-gradient(135deg, #fff, var(--primary));
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+      margin-bottom: .5rem;
+    }
+    .info-header p { color: var(--muted); font-size: .9rem; line-height: 1.7; }
+
+    .info-card {
+      background: var(--glass);
+      border: 1px solid var(--glass-border);
+      border-radius: 16px; padding: 1.4rem;
+      display: flex; align-items: flex-start; gap: 1rem;
+      transition: all .3s; backdrop-filter: blur(10px);
+      position: relative; overflow: hidden;
+    }
+    .info-card::before {
+      content: ''; position: absolute; top: 0; left: 0;
+      width: 3px; height: 100%;
+      background: linear-gradient(180deg, var(--primary), var(--secondary));
+    }
+    .info-card:hover {
+      background: rgba(14,165,233,.1);
+      border-color: rgba(14,165,233,.3);
+      transform: translateX(6px);
+    }
+    .info-icon {
+      width: 46px; height: 46px; border-radius: 12px; flex-shrink: 0;
+      background: linear-gradient(135deg, var(--primary), #0284c7);
+      display: grid; place-items: center; font-size: 1.1rem; color: #fff;
+      box-shadow: 0 4px 15px rgba(14,165,233,.3);
+    }
+    .info-icon.green { background: linear-gradient(135deg, var(--secondary), #16a34a); box-shadow: 0 4px 15px rgba(34,197,94,.3); }
+    .info-icon.orange { background: linear-gradient(135deg, #f97316, #ea580c); box-shadow: 0 4px 15px rgba(249,115,22,.3); }
+    .info-icon.purple { background: linear-gradient(135deg, #a855f7, #7c3aed); box-shadow: 0 4px 15px rgba(168,85,247,.3); }
+    .info-text h4 { font-size: .95rem; font-weight: 600; color: #fff; margin-bottom: .2rem; }
+    .info-text p, .info-text a {
+      font-size: .85rem; color: var(--muted); text-decoration: none; line-height: 1.6;
+    }
+    .info-text a:hover { color: var(--primary); }
+
+    /* Social Row */
+    .social-row { display: flex; gap: .8rem; flex-wrap: wrap; }
+    .social-pill {
+      display: flex; align-items: center; gap: .5rem;
+      padding: .5rem 1rem; border-radius: 50px;
+      border: 1px solid var(--glass-border);
+      background: var(--glass); color: var(--muted);
+      text-decoration: none; font-size: .82rem; transition: all .3s;
+    }
+    .social-pill:hover { transform: translateY(-2px); }
+    .social-pill.fb:hover { background: rgba(24,119,242,.15); border-color: #1877f2; color: #1877f2; }
+    .social-pill.ig:hover { background: rgba(225,48,108,.15); border-color: #e1306c; color: #e1306c; }
+    .social-pill.wa:hover { background: rgba(37,211,102,.15); border-color: #25d366; color: #25d366; }
+    .social-pill.tk:hover { background: rgba(105,201,208,.15); border-color: #69c9d0; color: #69c9d0; }
+
+    /* ─── CONTACT FORM ─── */
+    .contact-form-wrap {
+      background: var(--glass); border: 1px solid var(--glass-border);
+      border-radius: 24px; padding: 2.5rem;
+      backdrop-filter: blur(20px);
+      position: relative; overflow: hidden;
+    }
+    .contact-form-wrap::before {
+      content: ''; position: absolute;
+      top: -60px; right: -60px;
+      width: 200px; height: 200px; border-radius: 50%;
+      background: radial-gradient(circle, rgba(14,165,233,.15), transparent 70%);
+      pointer-events: none;
+    }
+
+    .form-title {
+      font-family: 'Montserrat', sans-serif; font-weight: 800;
+      font-size: 1.5rem; color: #fff; margin-bottom: .4rem;
+    }
+    .form-subtitle { color: var(--muted); font-size: .88rem; margin-bottom: 2rem; }
+
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2rem; }
+    .form-group { display: flex; flex-direction: column; gap: .5rem; margin-bottom: 1.2rem; }
+    .form-group label { font-size: .82rem; font-weight: 600; color: var(--muted); letter-spacing: .05em; text-transform: uppercase; }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      background: rgba(255,255,255,.05);
+      border: 1px solid var(--glass-border);
+      border-radius: 12px; padding: .85rem 1rem;
+      color: #fff; font-family: 'Poppins', sans-serif; font-size: .9rem;
+      outline: none; transition: all .3s; resize: vertical;
+    }
+    .form-group input::placeholder,
+    .form-group textarea::placeholder { color: rgba(148,163,184,.5); }
+    .form-group select option { background: var(--dark); }
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      border-color: var(--primary);
+      background: rgba(14,165,233,.08);
+      box-shadow: 0 0 0 3px rgba(14,165,233,.15);
+    }
+    .form-group.error input,
+    .form-group.error textarea { border-color: #ef4444; box-shadow: 0 0 0 3px rgba(239,68,68,.15); }
+    .form-group .error-msg { font-size: .78rem; color: #ef4444; display: none; }
+    .form-group.error .error-msg { display: block; }
+
+    .btn-submit {
+      width: 100%; padding: 1rem;
+      background: linear-gradient(135deg, var(--primary), #0284c7);
+      color: #fff; border: none; border-radius: 12px;
+      font-family: 'Poppins', sans-serif; font-size: 1rem; font-weight: 600;
+      cursor: pointer; transition: all .3s;
+      display: flex; align-items: center; justify-content: center; gap: .6rem;
+      box-shadow: 0 8px 25px rgba(14,165,233,.35);
+      position: relative; overflow: hidden;
+    }
+    .btn-submit::before {
+      content: ''; position: absolute; inset: 0;
+      background: linear-gradient(135deg, rgba(255,255,255,.15), transparent);
+      opacity: 0; transition: opacity .3s;
+    }
+    .btn-submit:hover { transform: translateY(-2px); box-shadow: 0 12px 35px rgba(14,165,233,.45); }
+    .btn-submit:hover::before { opacity: 1; }
+    .btn-submit:active { transform: translateY(0); }
+    .btn-submit.loading { pointer-events: none; opacity: .7; }
+
+    /* Success Message */
+    .success-msg {
+      display: none; text-align: center; padding: 2rem;
+      animation: fadeIn .5s ease;
+    }
+    .success-msg .check-icon {
+      width: 70px; height: 70px; border-radius: 50%;
+      background: linear-gradient(135deg, var(--secondary), #16a34a);
+      display: grid; place-items: center; font-size: 1.8rem; margin: 0 auto 1rem;
+      box-shadow: 0 8px 25px rgba(34,197,94,.4);
+    }
+    .success-msg h3 { font-size: 1.3rem; color: #fff; margin-bottom: .5rem; }
+    .success-msg p { color: var(--muted); font-size: .9rem; }
+
+    /* ─── MAP SECTION ─── */
+    .map-section { padding: 0 5% 6rem; max-width: 1280px; margin: 0 auto; }
+    .map-section h2 {
+      font-family: 'Montserrat', sans-serif; font-weight: 800;
+      font-size: 1.5rem; color: #fff; margin-bottom: 1.5rem;
+      display: flex; align-items: center; gap: .6rem;
+    }
+    .map-section h2 i { color: var(--primary); }
+    .map-wrap {
+      border-radius: 20px; overflow: hidden;
+      border: 1px solid var(--glass-border);
+      box-shadow: 0 20px 60px rgba(0,0,0,.4);
+      height: 420px;
+    }
+    .map-wrap iframe { width: 100%; height: 100%; border: none; display: block; }
+
+    /* ─── FAQ ─── */
+    .faq-section { padding: 0 5% 6rem; max-width: 1280px; margin: 0 auto; }
+    .faq-section h2 {
+      font-family: 'Montserrat', sans-serif; font-weight: 800;
+      font-size: 1.8rem; text-align: center; margin-bottom: 2.5rem;
+      background: linear-gradient(135deg, #fff, var(--primary));
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    }
+    .faq-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2rem; }
+    .faq-item {
+      background: var(--glass); border: 1px solid var(--glass-border);
+      border-radius: 14px; overflow: hidden; transition: border-color .3s;
+    }
+    .faq-item:hover { border-color: rgba(14,165,233,.3); }
+    .faq-q {
+      padding: 1.2rem 1.4rem; display: flex; align-items: center; justify-content: space-between;
+      cursor: pointer; font-weight: 600; font-size: .9rem; color: #fff;
+      gap: 1rem;
+    }
+    .faq-q i { color: var(--primary); font-size: .8rem; transition: transform .3s; flex-shrink: 0; }
+    .faq-item.open .faq-q i { transform: rotate(180deg); }
+    .faq-a {
+      max-height: 0; overflow: hidden; transition: max-height .4s ease, padding .3s;
+      color: var(--muted); font-size: .87rem; line-height: 1.7;
+      padding: 0 1.4rem;
+    }
+    .faq-item.open .faq-a { max-height: 200px; padding: 0 1.4rem 1.2rem; }
+
+   
+    @keyframes waPulse {
+      0%,100% { box-shadow: 0 8px 25px rgba(37,211,102,.5); }
+      50% { box-shadow: 0 8px 45px rgba(37,211,102,.8), 0 0 0 12px rgba(37,211,102,.1); }
+    }
+
+    /* ─── ANIMATIONS ─── */
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+    .fade-up { opacity: 0; transform: translateY(30px); transition: opacity .7s ease, transform .7s ease; }
+    .fade-up.visible { opacity: 1; transform: translateY(0); }
+
+    /* ─── MOBILE NAV ─── */
+    @media (max-width: 900px) {
+      .hamburger { display: flex; }
+      .nav-menu, #navSocial {
+        display: none; position: fixed; top: 70px; left: 0; right: 0;
+        flex-direction: column; background: rgba(6,13,26,.97);
+        padding: 2rem; gap: 1.5rem; border-bottom: 1px solid var(--glass-border);
+        backdrop-filter: blur(20px); z-index: 999; list-style: none;
+      }
+      .nav-menu.open, #navSocial.open { display: flex; }
+      #navSocial { top: auto; bottom: 0; flex-direction: row; justify-content: center; border-top: 1px solid var(--glass-border); border-bottom: none; padding: 1rem; }
+      .contact-grid { grid-template-columns: 1fr; }
+      .form-row { grid-template-columns: 1fr; }
+      .faq-grid { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr 1fr; gap: 2rem; }
+      .footer-bottom { flex-direction: column; gap: .5rem; text-align: center; }
+    }
+    @media (max-width: 600px) {
+      .footer-grid { grid-template-columns: 1fr; }
+      .contact-form-wrap { padding: 1.5rem; }
+    }
+  </style>
+</head>
+<body>
+ <!-- ===================== NAVBAR ===================== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">Happy<span>Tours</span></a>
+      <ul class="nav-menu" id="navLinks">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="trip.html" class="nav-link">Trip</a></li>
+        <li><a href="blog.html" class="nav-link">Blog</a></li>
+        <li><a href="contact.html" class="nav-link active">Contact</a></li>
+      </ul>
+      <div class="nav-social" id="navSocial">
+        <a href="https://web.facebook.com/people/Happy-Tours/61576778803212/" target="_blank" data-tooltip="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://www.instagram.com/happytours__?igsh=MWpjaXJ3M3VuYWxwcw==" target="_blank" data-tooltip="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="https://wa.me/+94 76 711 5980" target="_blank" data-tooltip="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        <a href="https://www.tiktok.com/@happytours__?_r=1&_t=ZS-92sRC1Wweer" target="_blank" data-tooltip="TikTok"><i class="fab fa-tiktok"></i></a>
+      </div>
+      <div class="hamburger" id="hamburger">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+<!-- ─── PAGE HERO ─── -->
+<section class="page-hero">
+  <div class="page-hero-grid"></div>
+  <h1>Contact Us</h1>
+  <div class="breadcrumb">
+    <a href="index.html">Home</a>
+    <i class="fas fa-chevron-right" style="font-size:.7rem"></i>
+    <span>Contact</span>
+  </div>
+</section>
+
+<!-- ─── CONTACT SECTION ─── -->
+<section class="contact-section">
+  <div class="contact-grid">
+
+    <!-- LEFT: Info -->
+    <div class="contact-info fade-up">
+      <div class="info-header">
+        <h2>Get In Touch With Us</h2>
+        <p>Have a question or ready to plan your dream Sri Lanka adventure? We're here to help every step of the way.</p>
+      </div>
+
+      <div class="info-card">
+        <div class="info-icon"><i class="fas fa-map-marker-alt"></i></div>
+        <div class="info-text">
+          <h4>Our Office</h4>
+          <p>Matara Srilanka</p>
+        </div>
+      </div>
+
+      <div class="info-card">
+        <div class="info-icon green"><i class="fas fa-phone-alt"></i></div>
+        <div class="info-text">
+          <h4>Phone &amp; WhatsApp</h4>
+          <a href="tel:076 711 5980">076 711 5980</a><br>
+          <a href="https://wa.me/076 711 5980">Chat on WhatsApp</a>
+        </div>
+      </div>
+
+      <div class="info-card">
+        <div class="info-icon orange"><i class="fas fa-envelope"></i></div>
+        <div class="info-text">
+          <h4>Email Us</h4>
+          <a href="mailto:Happytoursoffical@gmail.com
+   ">Happytoursoffical@gmail.com
+</a><br>
+         
+        </div>
+      </div>
+
+      <div class="info-card">
+        <div class="info-icon purple"><i class="fas fa-clock"></i></div>
+        <div class="info-text">
+          <h4>Working Hours</h4>
+          <p>Mon – Fri: 8:00 AM – 6:00 PM<br>Sat – Sun: 9:00 AM – 4:00 PM</p>
+        </div>
+      </div>
+
+      <div>
+        <p style="font-size:.82rem; color:var(--muted); margin-bottom:.8rem; font-weight:600; text-transform:uppercase; letter-spacing:.05em;">Follow Us</p>
+        <div class="social-row">
+          <a href="https://web.facebook.com/people/Happy-Tours/61576778803212/" target="_blank" class="social-pill fb"><i class="fab fa-facebook-f"></i> Facebook</a>
+          <a href="https://www.instagram.com/happytours__?igsh=MWpjaXJ3M3VuYWxwcw==" target="_blank" class="social-pill ig"><i class="fab fa-instagram"></i> Instagram</a>
+          <a href="https://wa.me/+94 76 711 5980" target="_blank" class="social-pill wa"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+          <a href="https://www.tiktok.com/@happytours__?_r=1&_t=ZS-92sRC1Wweer" target="_blank" class="social-pill tk"><i class="fab fa-tiktok"></i> TikTok</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- RIGHT: Form -->
+    <div class="contact-form-wrap fade-up" style="transition-delay:.15s">
+      <div class="form-title">Send Us a Message</div>
+      <p class="form-subtitle">Fill out the form and our team will get back to you within 24 hours.</p>
+
+      <form id="contactForm" novalidate>
+        <div class="form-row">
+          <div class="form-group" id="grp-name">
+            <label>Full Name</label>
+            <input type="text" id="fname" placeholder="John Doe"/>
+            <span class="error-msg">Please enter your name.</span>
+          </div>
+          <div class="form-group" id="grp-email">
+            <label>Email Address</label>
+            <input type="email" id="femail" placeholder="john@email.com"/>
+            <span class="error-msg">Please enter a valid email.</span>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group" id="grp-phone">
+            <label>Phone Number</label>
+            <input type="tel" id="fphone" placeholder="+94 7X XXX XXXX"/>
+            <span class="error-msg">Please enter your phone number.</span>
+          </div>
+          <div class="form-group">
+            <label>Tour Interest</label>
+            <select id="ftour">
+              <option value="">Select a package...</option>
+              <option>Beach &amp; Coastal Tour</option>
+              <option>Cultural Heritage Tour</option>
+              <option>Wildlife Safari</option>
+              <option>Hill Country Adventure</option>
+              <option>Honeymoon Package</option>
+              <option>Custom Private Tour</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Travel Date</label>
+            <input type="date" id="fdate"/>
+          </div>
+          <div class="form-group">
+            <label>Number of Travellers</label>
+            <select id="ftravellers">
+              <option value="">Select...</option>
+              <option>1 Person</option>
+              <option>2 People</option>
+              <option>3–5 People</option>
+              <option>6–10 People</option>
+              <option>10+ People</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group" id="grp-msg">
+          <label>Your Message</label>
+          <textarea id="fmsg" rows="4" placeholder="Tell us about your dream trip..."></textarea>
+          <span class="error-msg">Please enter your message.</span>
+        </div>
+
+        <button type="submit" class="btn-submit" id="submitBtn">
+          <i class="fas fa-paper-plane"></i> Send Message
+        </button>
+      </form>
+
+      <!-- Success -->
+      <div class="success-msg" id="successMsg">
+        <div class="check-icon">✓</div>
+        <h3>Message Sent!</h3>
+        <p>Thank you for contacting Happy Tours Sri Lanka.<br>We'll get back to you within 24 hours.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ─── MAP ─── -->
+<section class="map-section fade-up">
+  <h2><i class="fas fa-map-marked-alt"></i> Find Us on the Map</h2>
+  <div class="map-wrap">
+    <iframe
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d31723.32757531776!2d80.49079549301138!3d5.947239276437604!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ae138f15e0a0d6d%3A0x633513a078652d88!2sMatara!5e0!3m2!1sen!2slk!4v1713854743207!5m2!1sen!2slk" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+      allowfullscreen="" loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade"
+      title="Happy Tours Sri Lanka Office Location">
+    </iframe>
+  </div>
+</section>
+
+<!-- ─── FAQ ─── -->
+<section class="faq-section">
+  <h2>Frequently Asked Questions</h2>
+  <div class="faq-grid">
+    <div class="faq-item">
+      <div class="faq-q">How far in advance should I book? <i class="fas fa-chevron-down"></i></div>
+      <div class="faq-a">We recommend booking at least 2–4 weeks in advance, especially during peak season (December–March). For larger groups, earlier booking is advised.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">Do you offer custom tour packages? <i class="fas fa-chevron-down"></i></div>
+      <div class="faq-a">Absolutely! We specialize in tailored itineraries. Contact us with your preferences and budget, and we'll craft the perfect Sri Lanka experience for you.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">What is included in the tour price? <i class="fas fa-chevron-down"></i></div>
+      <div class="faq-a">Our packages typically include accommodation, transport, a dedicated guide, and selected meals. Check individual package details or ask us for a full breakdown.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">Is Sri Lanka safe for tourists? <i class="fas fa-chevron-down"></i></div>
+      <div class="faq-a">Sri Lanka is a very welcoming and generally safe destination for tourists. Our guides are trained to ensure your safety and comfort throughout the journey.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">What is your cancellation policy? <i class="fas fa-chevron-down"></i></div>
+      <div class="faq-a">Cancellations made 14+ days before departure receive a full refund. Within 7–14 days, a 50% refund applies. Please refer to your booking terms for full details.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">Do you provide airport pickup? <i class="fas fa-chevron-down"></i></div>
+      <div class="faq-a">Yes! We offer airport pickup and drop-off services from Bandaranaike International Airport (CMB) and Mattala Rajapaksa Airport (HRI).</div>
+    </div>
+  </div>
+</section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo">Happy<span>Tours</span></a>
+          <p class="footer-desc">Your trusted travel partner for exploring the incredible island of Sri Lanka. We craft personalised journeys that create lifetime memories.</p>
+          <div class="footer-social">
+            <a href="https://web.facebook.com/people/Happy-Tours/61576778803212/" target="_blank" class="fb" data-tooltip="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://www.instagram.com/happytours__?igsh=MWpjaXJ3M3VuYWxwcw==" target="_blank" class="ig" data-tooltip="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://wa.me/+94 76 711 5980" target="_blank" class="wa" data-tooltip="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+            <a href="https://www.tiktok.com/@happytours__?_r=1&_t=ZS-92sRC1Wweer" target="_blank" class="tt" data-tooltip="TikTok"><i class="fab fa-tiktok"></i></a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer-heading">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="trip.html">Tour Packages</a></li>
+            <li><a href="blog.html">Travel Blog</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-heading">Popular Tours</h4>
+          <ul class="footer-links">
+            <li><a href="trip.html">Cultural Triangle Tour</a></li>
+            <li><a href="trip.html">Beach & Wildlife Safari</a></li>
+            <li><a href="trip.html">Hill Country Escape</a></li>
+            <li><a href="trip.html">Romantic Honeymoon</a></li>
+            <li><a href="trip.html">Family Adventure</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-heading">Get In Touch</h4>
+          <div class="footer-contact-item">
+            <div class="footer-contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div class="footer-contact-text"><strong>Address</strong>Matara Srilanka</div>
+          </div>
+          <div class="footer-contact-item">
+            <div class="footer-contact-icon"><i class="fas fa-phone"></i></div>
+            <div class="footer-contact-text"><strong>Phone</strong>076 711 5980</div>
+          </div>
+          <div class="footer-contact-item">
+            <div class="footer-contact-icon"><i class="fas fa-envelope"></i></div>
+            <div class="footer-contact-text"><strong>Email</strong>Happytoursoffical@gmail.com</div>
+          </div>
+          <h4 class="footer-heading" style="margin-top:20px;">Newsletter</h4>
+          <form class="newsletter-form" onsubmit="return false;">
+            <input type="email" class="newsletter-input" placeholder="Your email address">
+            <button class="newsletter-btn">Subscribe</button>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copy">© 2026 <a href="alona.lk">Alona Web Team</a>. All rights reserved. Crafted with ❤️ in Sri Lanka.</p>
+        <p class="footer-copy">
+          <a href="#">Privacy Policy</a> &nbsp;·&nbsp;
+          <a href="#">Terms of Service</a>
+        </p>
+      </div>
+    </div>
+  </footer>
+<script>
+  // ─── HAMBURGER ───
+  const hamburger = document.getElementById('hamburger');
+  const navLinks  = document.getElementById('navLinks');
+  const navSocial = document.getElementById('navSocial');
+
+  hamburger.addEventListener('click', () => {
+    navLinks.classList.toggle('open');
+    navSocial.classList.toggle('open');
+    const spans = hamburger.querySelectorAll('span');
+    spans[0].style.transform = navLinks.classList.contains('open') ? 'rotate(45deg) translate(5px,5px)' : '';
+    spans[1].style.opacity   = navLinks.classList.contains('open') ? '0' : '1';
+    spans[2].style.transform = navLinks.classList.contains('open') ? 'rotate(-45deg) translate(5px,-5px)' : '';
+  });
+
+  // ─── FAQ ACCORDION ───
+  document.querySelectorAll('.faq-q').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const item = btn.parentElement;
+      const isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(i => i.classList.remove('open'));
+      if (!isOpen) item.classList.add('open');
+    });
+  });
+
+  // ─── FORM VALIDATION ───
+  const form = document.getElementById('contactForm');
+  const successMsg = document.getElementById('successMsg');
+
+  form.addEventListener('submit', e => {
+    e.preventDefault();
+    let valid = true;
+
+    const checks = [
+      { id: 'fname',  grp: 'grp-name',  test: v => v.trim().length >= 2 },
+      { id: 'femail', grp: 'grp-email', test: v => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v) },
+      { id: 'fphone', grp: 'grp-phone', test: v => v.trim().length >= 7 },
+      { id: 'fmsg',   grp: 'grp-msg',   test: v => v.trim().length >= 10 },
+    ];
+
+    checks.forEach(({ id, grp, test }) => {
+      const el  = document.getElementById(id);
+      const grpEl = document.getElementById(grp);
+      if (!test(el.value)) { grpEl.classList.add('error'); valid = false; }
+      else grpEl.classList.remove('error');
+    });
+
+    if (!valid) return;
+
+    const btn = document.getElementById('submitBtn');
+    btn.classList.add('loading');
+    btn.innerHTML = '<i class="fas fa-circle-notch fa-spin"></i> Sending...';
+
+    setTimeout(() => {
+      form.style.display = 'none';
+      successMsg.style.display = 'block';
+    }, 1800);
+  });
+
+  // ─── SCROLL ANIMATIONS ───
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); } });
+  }, { threshold: 0.12 });
+
+  document.querySelectorAll('.fade-up').forEach((el, i) => {
+    el.style.transitionDelay = el.style.transitionDelay || `${i * 0.08}s`;
+    observer.observe(el);
+  });
+</script>
+</body>
+</html>

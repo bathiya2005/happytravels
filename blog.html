@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Sri Lanka Travel Blog – Tips, guides & stories from Happy Tours Sri Lanka" />
+  <title>Travel Blog – Happy Tours Sri Lanka</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✈️</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">Happy<span>Tours</span></a>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="trip.html" class="nav-link">Trip</a></li>
+        <li><a href="blog.html" class="nav-link active">Blog</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+    <div class="nav-social">
+        <a href="https://web.facebook.com/people/Happy-Tours/61576778803212/" target="_blank" data-tooltip="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://www.instagram.com/happytours__?igsh=MWpjaXJ3M3VuYWxwcw==" target="_blank" data-tooltip="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="https://wa.me/+94 76 711 5980" target="_blank" data-tooltip="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        <a href="https://www.tiktok.com/@happytours__?_r=1&_t=ZS-92sRC1Wweer" target="_blank" data-tooltip="TikTok"><i class="fab fa-tiktok"></i></a>
+      </div>
+      <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+    </div>
+  </nav>
+
+  <section class="page-hero">
+    <div class="page-hero-bg" style="background-image:url('img/hero2.jpg')"></div>
+    <div class="container page-hero-content">
+      <div class="breadcrumb">
+        <a href="index.html">Home</a>
+        <i class="fas fa-chevron-right"></i>
+        <span>Travel Blog</span>
+      </div>
+      <h1 class="page-hero-title">Travel <span style="background:linear-gradient(135deg,var(--primary),var(--secondary));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">Blogs</span></h1>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <!-- Search -->
+      <!-- <div class="reveal">
+        <div class="blog-search-bar">
+          <input type="text" class="blog-search-input" id="blogSearch" placeholder="Search articles...">
+          <button class="blog-search-btn"><i class="fas fa-search"></i></button>
+        </div>
+      </div> -->
+      <!-- Category Filters -->
+      <div class="filter-tabs reveal">
+        <!-- <button class="cat-filter-btn filter-btn active" data-cat="all">All</button>
+        <button class="cat-filter-btn filter-btn" data-cat="heritage">Heritage</button>
+        <button class="cat-filter-btn filter-btn" data-cat="travel-tips">Travel Tips</button>
+        <button class="cat-filter-btn filter-btn" data-cat="wildlife">Wildlife</button>
+        <button class="cat-filter-btn filter-btn" data-cat="food">Food</button>
+        <button class="cat-filter-btn filter-btn" data-cat="beach">Beach</button>
+      </div> -->
+
+      <div class="blog-full-grid">
+        <!-- Main Blog Posts -->
+        <div>
+          <div style="display:grid;grid-template-columns:1fr;gap:28px;">
+
+            <div class="blog-card blog-card-item reveal" data-category="heritage" style="display:grid;grid-template-columns:280px 1fr;border-radius:var(--radius);overflow:hidden;">
+              <div class="blog-img" style="aspect-ratio:auto;height:100%;">
+                <img src="img/wilpattuwa.jpg" alt="Sigiriya" loading="lazy" style="height:100%;object-fit:cover;">
+              </div>
+              <div class="blog-content">
+                <span class="blog-category">Heritage</span>
+                <div class="blog-title">Elephants in Sri Lanka</div>
+                <p class="blog-excerpt">Sri Lanka is one of the best places in the world to see elephants in the wild. Elephant tours are very popular with local and foreign tourists. Visitors can watch Asian elephants living freely in their natural environment. The best places to see elephants are Udawalawe National Park, Minneriya National Park, Kaudulla National Park, and Yala National Park. Minneriya is especially famous for the Elephant Gathering, where many elephants can be seen together during the dry season. Most elephant tours are done by jeep safari with experienced guides. These tours support wildlife protection and local communities. Seeing elephants in Sri Lanka is a memorable and meaningful experience...</p>
+                <div class="blog-meta">
+                  <span><i class="fas fa-calendar"></i>2026</span>
+                  <span><i class="fas fa-clock"></i> 5 min read</span>
+                  <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="blog-card blog-card-item reveal" data-category="travel-tips" style="display:grid;grid-template-columns:280px 1fr;border-radius:var(--radius);overflow:hidden;">
+              <div class="blog-img" style="aspect-ratio:auto;height:100%;">
+                <img src="img/Ancient historical sites in Sri Lanka.jpg" alt="Train Journey" loading="lazy" style="height:100%;object-fit:cover;">
+              </div>
+              <div class="blog-content">
+                <span class="blog-category">Travel Tips</span>
+                <div class="blog-title">Ancient historical sites in Sri Lanka</div>
+                <p class="blog-excerpt">Sri Lanka is rich in ancient history and natural beauty. Some of the most important historical places are Anuradhapura, Polonnaruwa, Sigiriya Rock Fortress, Dambulla Cave Temple, and Kandy, home of the Sacred Tooth Relic. These places show the country’s long history, culture, and architecture. Sri Lanka is also one of the best countries to see elephants in the wild. The best places for elephant watching are Udawalawe National Park, Minneriya National Park, Kaudulla National Park, and Yala National Park. Visiting these places gives travelers a memorable and meaningful experience...</p>
+                <div class="blog-meta">
+                  <span><i class="fas fa-calendar"></i> 2026</span>
+                  <span><i class="fas fa-clock"></i> 7 min read</span>
+                  <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="blog-card blog-card-item reveal" data-category="wildlife" style="display:grid;grid-template-columns:280px 1fr;border-radius:var(--radius);overflow:hidden;">
+              <div class="blog-img" style="aspect-ratio:auto;height:100%;">
+                <img src="img/Aberdeen.jpg" alt="Leopard" loading="lazy" style="height:100%;object-fit:cover;">
+              </div>
+              <div class="blog-content">
+                <span class="blog-category">Wildlife</span>
+                <div class="blog-title">waterfalls in Sri Lanka</div>
+                <p class="blog-excerpt">Sri Lanka is famous for its beautiful waterfalls, especially in the hill country. These waterfalls are surrounded by green forests, tea plantations, and mountains, making them popular tourist attractions. Some of the most famous waterfalls in Sri Lanka are Bambarakanda Falls (the tallest waterfall, located in Kalupahana), Dunhinda Falls (Badulla), Ravana Falls (Ella), Devon Falls (Talawakele), St. Clair’s Falls (Talawakele), and Diyaluma Falls (Koslanda). Many of these waterfalls can be easily reached by road. Visiting waterfalls in Sri Lanka is a refreshing experience and a great way to enjoy the country’s natural beauty.</p>
+                <div class="blog-meta">
+                  <span><i class="fas fa-calendar"></i> 2026</span>
+                  <span><i class="fas fa-clock"></i> 6 min read</span>
+                  <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="blog-card blog-card-item reveal" data-category="food" style="display:grid;grid-template-columns:280px 1fr;border-radius:var(--radius);overflow:hidden;">
+              <div class="blog-img" style="aspect-ratio:auto;height:100%;">
+                <img src="img/srilanka beach.jpg" alt="Sri Lankan Food" loading="lazy" style="height:100%;object-fit:cover;">
+              </div>
+              <div class="blog-content">
+                <span class="blog-category">Beach</span>
+                <div class="blog-title">srilanka beach</div>
+                <p class="blog-excerpt">Sri Lanka is famous for its beautiful beaches that stretch along the Indian Ocean. Soft golden sand, clear blue water, and tall coconut trees create a calm and relaxing view. Beaches like Unawatuna, Mirissa, Bentota, and Arugam Bay attract visitors from all over the world. People enjoy swimming, surfing, whale watching, and boat rides. Fishermen can be seen early in the morning, adding local life to the shore. Sunsets are colorful and peaceful, making perfect moments for photos. Sri Lankan beaches offer nature, culture, and simple joy for travelers. Families, couples, and solo guests find comfort, warmth, and smiles everywhere..</p>
+                <div class="blog-meta">
+                  <span><i class="fas fa-calendar"></i> 2026</span>
+                  <span><i class="fas fa-clock"></i> 8 min read</span>
+                  <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="blog-card blog-card-item reveal" data-category="beach" style="display:grid;grid-template-columns:280px 1fr;border-radius:var(--radius);overflow:hidden;">
+              <div class="blog-img" style="aspect-ratio:auto;height:100%;">
+                <img src="img/Tea Factory.jpg" alt="Best Beaches" loading="lazy" style="height:100%;object-fit:cover;">
+              </div>
+              <div class="blog-content">
+                <span class="blog-category">Ceylon tea</span>
+                <div class="blog-title">The 10 Most Beautiful Beaches in Sri Lanka You Need to Visit</div>
+                <p class="blog-excerpt">The Sri Lanka team is a group of experienced local professionals dedicated to providing reliable travel and service support across the island. With strong local knowledge, the team helps visitors explore beaches, cultural sites, wildlife parks, and hill country with ease. Friendly guidance, clear communication, and well-planned arrangements ensure smooth trips for all guests. From airport pickup to hotel bookings and guided tours, the Sri Lanka team focuses on comfort and safety. Their goal is to share the beauty, history, and traditions of Sri Lanka while creating memorable experiences for every traveler..</p>
+                <div class="blog-meta">
+                  <span><i class="fas fa-calendar"></i> 2026</span>
+                  <span><i class="fas fa-clock"></i> 6 min read</span>
+                  <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Sidebar -->
+        <aside class="blog-sidebar">
+          <div class="sidebar-widget">
+            <div class="sidebar-title">Categories</div>
+            <ul class="category-list">
+              <li><a href="#">Heritage & Culture <span>8</span></a></li>
+              <li><a href="#">Travel Tips <span>12</span></a></li>
+              <li><a href="#">Wildlife <span>6</span></a></li>
+              <li><a href="#">Food & Cuisine <span>9</span></a></li>
+              <li><a href="#">Beach & Water <span>7</span></a></li>
+              <li><a href="#">Adventure <span>5</span></a></li>
+            </ul>
+          </div>
+          <div class="sidebar-widget">
+            <div class="sidebar-title">Recent Posts</div>
+            <div class="recent-post">
+              <div class="recent-post-img">
+                <img src="https://images.unsplash.com/photo-1608658597660-b8d7daa8a1b5?w=200&q=80" alt="Sigiriya" loading="lazy">
+              </div>
+              <div>
+                <div class="recent-post-title">Climbing Sigiriya: A Complete Guide</div>
+                <div class="recent-post-date"><i class="fas fa-calendar" style="color:var(--primary)"></i> March 15, 2025</div>
+              </div>
+            </div>
+            <div class="recent-post">
+              <div class="recent-post-img">
+                <img src="https://images.unsplash.com/photo-1583087834825-8b76cf4f94bd?w=200&q=80" alt="Train" loading="lazy">
+              </div>
+              <div>
+                <div class="recent-post-title">Kandy to Ella Train Journey Guide</div>
+                <div class="recent-post-date"><i class="fas fa-calendar" style="color:var(--primary)"></i> Feb 28, 2025</div>
+              </div>
+            </div>
+            <div class="recent-post">
+              <div class="recent-post-img">
+                <img src="https://images.unsplash.com/photo-1552250575-e508473b090f?w=200&q=80" alt="Wildlife" loading="lazy">
+              </div>
+              <div>
+                <div class="recent-post-title">Yala Wildlife Spotting Guide</div>
+                <div class="recent-post-date"><i class="fas fa-calendar" style="color:var(--primary)"></i> Jan 10, 2025</div>
+              </div>
+            </div>
+          </div>
+          <div class="sidebar-widget">
+            <div class="sidebar-title">Popular Tags</div>
+            <div class="tags-cloud">
+              <span class="tag">Sigiriya</span>
+              <span class="tag">Kandy</span>
+              <span class="tag">Ella</span>
+              <span class="tag">Mirissa</span>
+              <span class="tag">Yala</span>
+              <span class="tag">Wildlife</span>
+              <span class="tag">Beaches</span>
+              <span class="tag">Tea</span>
+              <span class="tag">Culture</span>
+              <span class="tag">Food</span>
+              <span class="tag">Budget Travel</span>
+              <span class="tag">Honeymoon</span>
+            </div>
+          </div>
+          <div class="sidebar-widget" style="background:linear-gradient(135deg,var(--primary),var(--primary-dark));border:none;">
+            <h4 style="font-size:1.1rem;font-weight:700;margin-bottom:10px;">Plan Your Trip</h4>
+            <p style="color:rgba(255,255,255,0.85);font-size:0.88rem;margin-bottom:20px;line-height:1.7;">Ready to explore Sri Lanka? Contact us for a free custom itinerary.</p>
+            <a href="contact.html" class="btn" style="background:var(--white);color:var(--primary);padding:10px 20px;font-size:0.85rem;font-weight:700;width:100%;justify-content:center;"><i class="fas fa-paper-plane"></i> Get Free Quote</a>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo">Happy<span>Tours</span></a>
+          <p class="footer-desc">Your trusted travel partner for exploring the incredible island of Sri Lanka. We craft personalised journeys that create lifetime memories.</p>
+          <div class="footer-social">
+            <a href="https://web.facebook.com/people/Happy-Tours/61576778803212/" target="_blank" class="fb" data-tooltip="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://www.instagram.com/happytours__?igsh=MWpjaXJ3M3VuYWxwcw==" target="_blank" class="ig" data-tooltip="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://wa.me/+94 76 711 5980" target="_blank" class="wa" data-tooltip="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+            <a href="https://www.tiktok.com/@happytours__?_r=1&_t=ZS-92sRC1Wweer" target="_blank" class="tt" data-tooltip="TikTok"><i class="fab fa-tiktok"></i></a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer-heading">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="trip.html">Tour Packages</a></li>
+            <li><a href="blog.html">Travel Blog</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-heading">Popular Tours</h4>
+          <ul class="footer-links">
+            <li><a href="trip.html">Cultural Triangle Tour</a></li>
+            <li><a href="trip.html">Beach & Wildlife Safari</a></li>
+            <li><a href="trip.html">Hill Country Escape</a></li>
+            <li><a href="trip.html">Romantic Honeymoon</a></li>
+            <li><a href="trip.html">Family Adventure</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-heading">Get In Touch</h4>
+          <div class="footer-contact-item">
+            <div class="footer-contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div class="footer-contact-text"><strong>Address</strong>Matara Srilanka</div>
+          </div>
+          <div class="footer-contact-item">
+            <div class="footer-contact-icon"><i class="fas fa-phone"></i></div>
+            <div class="footer-contact-text"><strong>Phone</strong>076 711 5980</div>
+          </div>
+          <div class="footer-contact-item">
+            <div class="footer-contact-icon"><i class="fas fa-envelope"></i></div>
+            <div class="footer-contact-text"><strong>Email</strong>Happytoursoffical@gmail.com</div>
+          </div>
+          <h4 class="footer-heading" style="margin-top:20px;">Newsletter</h4>
+          <form class="newsletter-form" onsubmit="return false;">
+            <input type="email" class="newsletter-input" placeholder="Your email address">
+            <button class="newsletter-btn">Subscribe</button>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copy">© 2026 <a href="alona.lk">Alona Web Team</a>. All rights reserved. Crafted with ❤️ in Sri Lanka.</p>
+        <p class="footer-copy">
+          <a href="#">Privacy Policy</a> &nbsp;·&nbsp;
+          <a href="#">Terms of Service</a>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================== FLOATING WHATSAPP ===================== -->
+  <!-- <div class="whatsapp-float">
+    <span class="wa-tooltip">Chat with us</span>
+    <a href="https://wa.me/+94 76 711 5980" target="_blank" class="wa-btn"><i class="fab fa-whatsapp"></i></a>
+      <i class="fab fa-whatsapp"></i>
+    </a>
+  </div> -->
+  <script src="main.js"></script>
+</body>
+</html>
